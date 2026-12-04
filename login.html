@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141414">
+<meta name="robots" content="noindex, nofollow">
+<title>Login | UB MBA Consulting Group</title>
+<link rel="icon" href="images/ubmcg-favicon.png">
+<link rel="apple-touch-icon" href="images/ubmcg-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="auth.css?v=1">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__bar">
+    <a class="nav__pill nav__logo" href="index.html"><img src="images/ubmcg-logo.png" alt="UB MBA Consulting Group" width="600" height="313"></a>
+    <nav class="nav__pill nav__links" aria-label="Main"><a href="services.html">Services</a><a href="impact.html">Impact</a><a href="join.html">Join</a><a href="about.html">About</a><a href="support.html">Support</a></nav>
+    <div class="nav__pill nav__actions">
+      <a class="btn btn--blue btn--sm" href="submit.html">Submit a project</a>
+      <button class="nav__menu" aria-expanded="false" aria-controls="nav-sheet">Menu</button>
+    </div>
+  </div>
+  <nav class="nav__sheet" id="nav-sheet" aria-label="Mobile"><a href="services.html">Services<span>01</span></a><a href="impact.html">Impact<span>02</span></a><a href="join.html">Join<span>03</span></a><a href="about.html">About<span>04</span></a><a href="support.html">Support<span>05</span></a></nav>
+</header>
+<main id="main">
+<section class="pad on-paper" style="padding-top:140px">
+  <div class="wrap auth-wrap">
+    <p class="eyebrow">Internal · Proprietary Consulting Tools</p>
+    <div class="auth-card">
+      <h1 class="h1" style="font-size:28px">Sign in</h1>
+      <p class="auth-lede">This area is restricted to UB MBA Consulting Group admins and consultants.</p>
+      <form id="login-form" novalidate>
+        <label class="auth-field"><span>User ID</span>
+          <select id="login-user" required>
+            <option value="" disabled selected>Select a user</option>
+            <option value="admin">Admin</option>
+            <option value="consultant">Consultant</option>
+          </select>
+        </label>
+        <label class="auth-field"><span>Password</span>
+          <input id="login-pass" type="password" autocomplete="current-password" required>
+        </label>
+        <p class="auth-error" id="login-error" role="alert"></p>
+        <button class="btn btn--blue" type="submit" style="width:100%; justify-content:center">Sign in</button>
+      </form>
+      <p class="auth-note">This is a client-side gate for internal convenience, not a secure login system — this site is a public static repository, so do not put anything here you would not want visible to anyone with the page source.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <img class="footer__logo" src="images/ubmcg-logo-white.png" alt="UB MBA Consulting Group" width="600" height="313">
+        <p class="footer__tag">Strategy. Analytics. AI. Solutions That Move Business Forward.</p>
+        <p>UB MBA Consulting Group delivers pro bono, student-led consulting that helps Western New York organizations turn challenges into measurable results.</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="impact.html">Impact</a></li><li><a href="join.html">Join</a></li><li><a href="about.html">About</a></li><li><a href="support.html">Support</a></li></ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li>University at Buffalo School of Management</li>
+          <li><a href="mailto:buffalombaconsulting@gmail.com">buffalombaconsulting@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/company/ub-mba-consulting" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom mono"><p>© 2026 UB MBA Consulting Group</p><p>University at Buffalo School of Management</p></div>
+  </div>
+</footer>
+<script src="script.js?v=7" defer></script>
+<script src="auth.js?v=1" defer></script>
+</body>
+</html>

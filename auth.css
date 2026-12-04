@@ -1,0 +1,60 @@
+.auth-wrap { max-width: 420px; margin: 0 auto; }
+.auth-card { border: 1px solid var(--line-light); border-radius: var(--r-lg); background: var(--white); color: var(--ink); padding: 28px; }
+.auth-card h1 { margin: 0 0 6px; }
+.auth-card p.auth-lede { color: var(--steel); margin: 0 0 24px; }
+.auth-field { display: block; margin-bottom: 16px; }
+.auth-field span { display: block; font: 620 13px/1 var(--font); letter-spacing: -.01em; margin-bottom: 8px; }
+.auth-field input, .auth-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(20,20,20,.18);
+  font: 400 15px/1.3 var(--font);
+  background: var(--paper-2);
+  color: var(--ink);
+}
+.auth-field input:focus, .auth-field select:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+.auth-error { color: #c0392b; font-size: 14px; margin: 0 0 16px; min-height: 1.2em; }
+.auth-note { color: var(--steel); font-size: 13px; margin-top: 20px; }
+
+.tools-dir .card-grid--3 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.tools-dir .card h3 { margin: 0 0 8px; }
+.tools-dir .card .persona { color: var(--fog); font-weight: 400; font-size: 14px; }
+.tools-dir .card code { display: block; font-family: var(--mono); font-size: 12px; color: var(--fog); margin-top: 10px; }
+.tools-dir .card-group { margin-bottom: 44px; }
+.tools-dir .card-group h2 { margin: 0 0 4px; }
+.tools-dir .card-group .aka { color: var(--fog); font-weight: 400; font-size: 15px; }
+.auth-topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+
+.tools-dir .card { min-height: 0; }
+.tools-dir .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.tools-dir .toggle-btn {
+  font: inherit;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.22);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.tools-dir .toggle-btn:hover { background: rgba(255,255,255,.08); }
+.tools-dir .detail { margin-top: 14px; border-top: 1px solid rgba(255,255,255,.14); padding-top: 12px; }
+.tools-dir .detail ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--fog); display: grid; gap: 6px; }
+.tools-dir .detail li.scope-heading { list-style: none; margin-left: -18px; font-weight: 620; color: var(--white); margin-top: 6px; }
+.tools-dir .skill-md {
+  margin-top: 14px;
+  padding: 16px;
+  border-radius: 10px;
+  background: rgba(0,0,0,.35);
+  border: 1px solid rgba(255,255,255,.14);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #d8d8dc;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 420px;
+  overflow-y: auto;
+}

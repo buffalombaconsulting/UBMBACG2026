@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141414">
+<meta name="robots" content="noindex, nofollow">
+<title>RFP Intake Dashboard | UB MBA Consulting Group</title>
+<link rel="icon" href="images/ubmcg-favicon.png">
+<link rel="apple-touch-icon" href="images/ubmcg-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="auth.css?v=1">
+<link rel="stylesheet" href="rfp-dashboard.css?v=1">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.6.2/chart.umd.min.js"></script>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__bar">
+    <a class="nav__pill nav__logo" href="index.html"><img src="images/ubmcg-logo.png" alt="UB MBA Consulting Group" width="600" height="313"></a>
+    <nav class="nav__pill nav__links" aria-label="Main"><a href="services.html">Services</a><a href="impact.html">Impact</a><a href="join.html">Join</a><a href="about.html">About</a><a href="support.html">Support</a></nav>
+    <div class="nav__pill nav__actions">
+      <a class="btn btn--blue btn--sm" href="submit.html">Submit a project</a>
+      <button class="nav__menu" aria-expanded="false" aria-controls="nav-sheet">Menu</button>
+    </div>
+  </div>
+  <nav class="nav__sheet" id="nav-sheet" aria-label="Mobile"><a href="services.html">Services<span>01</span></a><a href="impact.html">Impact<span>02</span></a><a href="join.html">Join<span>03</span></a><a href="about.html">About<span>04</span></a><a href="support.html">Support<span>05</span></a></nav>
+</header>
+<main id="main">
+<section class="pad on-ink tools-dir rfp-dash" style="padding-top:140px">
+  <div class="wrap">
+    <div class="auth-topbar">
+      <div>
+        <p class="eyebrow">Internal · Signed in as <span id="who">—</span></p>
+        <h1 class="h1" style="font-size:34px">RFP Intake Dashboard</h1>
+        <p class="rfp-lede">Upload an RFP and this runs a first pass across the PM, Fin. Analyst, and Retail tools, then lays out a 4-point review roadmap.</p>
+      </div>
+      <div class="rfp-topbar-actions">
+        <a class="btn btn--ghost btn--sm" href="proprietary-tools.html">All tools</a>
+        <button class="btn btn--ghost btn--sm" id="logout-btn" type="button">Log out</button>
+      </div>
+    </div>
+
+    <p class="rfp-disclaimer">This runs entirely in your browser — there is no backend on this static site, so nothing here calls a real AI model. It's pattern matching standing in for the PM / Fin. Analyst / Retail agents: treat every figure below as a first pass for a consultant to verify, not a verified read of the RFP.</p>
+
+    <div class="rfp-upload" id="rfp-upload">
+      <input type="file" id="rfp-file" accept=".txt,.md,.pdf" hidden>
+      <div class="rfp-upload__inner">
+        <p class="rfp-upload__title">Upload an RFP</p>
+        <p class="rfp-upload__hint">.txt, .md, or .pdf</p>
+        <button class="btn btn--blue" type="button" id="rfp-pick-btn">Choose file</button>
+        <p class="rfp-upload__file" id="rfp-file-name"></p>
+      </div>
+    </div>
+
+    <div class="rfp-status" id="rfp-status" hidden></div>
+
+    <div id="rfp-results" hidden>
+      <div class="rfp-stats" id="rfp-stats"></div>
+
+      <div class="rfp-charts">
+        <div class="rfp-chart-card">
+          <h3>Mentions by category</h3>
+          <canvas id="chart-categories"></canvas>
+        </div>
+        <div class="rfp-chart-card">
+          <h3>Dollar figures found</h3>
+          <canvas id="chart-money"></canvas>
+        </div>
+      </div>
+
+      <div class="card-group">
+        <h2>Deliverables → actionable items</h2>
+        <ul class="rfp-deliverables" id="rfp-deliverables"></ul>
+      </div>
+
+      <div class="card-group">
+        <div class="rfp-roadmap-head">
+          <h2>4-point review roadmap</h2>
+          <label class="rfp-toggle">
+            <input type="checkbox" id="site-visit-first">
+            Check-in is a site visit and happens before the midpoint review
+          </label>
+        </div>
+        <div class="rfp-roadmap" id="rfp-roadmap"></div>
+      </div>
+
+      <div class="card-group" id="rfp-dates-group" hidden>
+        <h2>Dates found in the RFP</h2>
+        <ul class="rfp-list" id="rfp-dates"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <img class="footer__logo" src="images/ubmcg-logo-white.png" alt="UB MBA Consulting Group" width="600" height="313">
+        <p class="footer__tag">Strategy. Analytics. AI. Solutions That Move Business Forward.</p>
+        <p>UB MBA Consulting Group delivers pro bono, student-led consulting that helps Western New York organizations turn challenges into measurable results.</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="impact.html">Impact</a></li><li><a href="join.html">Join</a></li><li><a href="about.html">About</a></li><li><a href="support.html">Support</a></li></ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li>University at Buffalo School of Management</li>
+          <li><a href="mailto:buffalombaconsulting@gmail.com">buffalombaconsulting@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/company/ub-mba-consulting" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom mono"><p>© 2026 UB MBA Consulting Group</p><p>University at Buffalo School of Management</p></div>
+  </div>
+</footer>
+<script src="script.js?v=7" defer></script>
+<script src="auth.js?v=1" defer></script>
+<script src="rfp-parser.js?v=1" defer></script>
+<script src="rfp-dashboard.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+.rfp-lede { color: var(--fog); max-width: 60ch; margin: 10px 0 0; }
+.rfp-topbar-actions { display: flex; gap: 8px; }
+
+.rfp-disclaimer {
+  font-size: 13px;
+  color: var(--fog);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 0 0 28px;
+  max-width: 80ch;
+}
+
+.rfp-upload {
+  border: 1px dashed rgba(255,255,255,.28);
+  border-radius: var(--r-lg);
+  padding: 36px;
+  text-align: center;
+  margin-bottom: 20px;
+  transition: border-color .2s, background-color .2s;
+}
+.rfp-upload--drag { border-color: var(--blue); background: rgba(47,107,255,.08); }
+.rfp-upload__title { font-weight: 620; font-size: 18px; margin: 0 0 4px; }
+.rfp-upload__hint { color: var(--fog); margin: 0 0 16px; font-size: 13px; }
+.rfp-upload__file { margin: 12px 0 0; font-size: 13px; color: var(--fog); }
+
+.rfp-status { margin: 0 0 24px; font-size: 14px; color: var(--fog); }
+.rfp-status--error { color: #e08383; }
+
+.rfp-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.rfp-stat-tile {
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+}
+.rfp-stat-tile__value { font-size: 28px; font-weight: 760; margin: 0; }
+.rfp-stat-tile__label { font-size: 12px; color: var(--fog); margin: 4px 0 0; text-transform: uppercase; letter-spacing: .06em; }
+
+.rfp-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 36px;
+}
+.rfp-chart-card {
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: var(--r-lg);
+  padding: 20px;
+  position: relative;
+  min-height: 260px;
+}
+.rfp-chart-card h3 { margin: 0 0 12px; font-size: 15px; }
+.rfp-chart-card canvas { max-height: 200px; }
+.rfp-chart-empty { color: var(--fog); font-size: 13px; text-align: center; padding-top: 60px; }
+
+.rfp-deliverables, .rfp-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.rfp-deliverable {
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 10px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+}
+.rfp-deliverable input { margin-top: 3px; }
+.rfp-deliverable--empty { color: var(--fog); font-style: italic; }
+
+.rfp-list li { font-size: 14px; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+.rfp-list__context { color: var(--fog); }
+
+.rfp-roadmap-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+.rfp-toggle { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--fog); }
+
+.rfp-roadmap { display: flex; align-items: stretch; gap: 10px; overflow-x: auto; padding-bottom: 8px; }
+.rfp-stage {
+  flex: 1 1 220px;
+  min-width: 220px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: var(--r-lg);
+  padding: 16px;
+}
+.rfp-stage h3 { font-size: 14px; margin: 0 0 10px; }
+.rfp-stage ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.rfp-stage li { font-size: 13px; color: var(--fog); border-left: 2px solid var(--blue); padding-left: 8px; }
+.rfp-stage-arrow { display: flex; align-items: center; color: var(--fog); font-size: 18px; flex: 0 0 auto; }
+
+@media (max-width: 720px) {
+  .rfp-roadmap { flex-direction: column; }
+  .rfp-stage-arrow { display: none; }
+}
